@@ -4,15 +4,15 @@ public class Main {
         //Task 16
         int[] Arraytest16 = {1, 4, 1, 4};
         System.out.println("Task 16 : Result : " + only14(Arraytest16));
-<<<<<<< HEAD
         //Task 17
         int[] Arraytest17 = {1, 2, 1, 4};
         System.out.println("Task 17 : Result : " + isEverywhere(Arraytest17, 4));
         //Task 18
         int[] Arraytest18 = {7, 7,6, 8, 6};
         System.out.println("Task 18 : Result : " + has77(Arraytest18));
-=======
->>>>>>> bdbea5c85ecbb7eda0d7c5be7a4f0cfe8a5e516b
+        //Task 19
+        int[] Arraytest19 = {3, 7, 2, 1, 3};
+        System.out.println("Task 19 : Result : " + haveThree(Arraytest19));
     }
 
     //Task 16 Method
@@ -23,7 +23,7 @@ public class Main {
         }
         return true;
     }
-<<<<<<< HEAD
+
 
     //Task 17 method
     public static boolean isEverywhere(int[] nums, int val) {
@@ -33,7 +33,7 @@ public class Main {
         return true;
     }
 
-    //Task 18 method
+    //Task 18 Method
     public static boolean has77(int[] nums) {
         for (int i = 0; i < nums.length - 1; i++) {
             if (nums[i] == 7 && nums[i + 1] == 7) return true;
@@ -41,8 +41,15 @@ public class Main {
         }
         return false;
     }
+    //Task 19 Method
+    public static boolean haveThree (int[] nums) {
+        int count3 = 0;
+        for (int i = 0; i < nums.length - 1; i++) {
+            if (nums[i] == 3) {
+                count3++;}
+            if(i < nums.length - 1 && nums[i] == 3 && nums[i+1] == 3) return false;
+        }
+        return count3 == 3;
+    }
 }
 
-=======
-}
->>>>>>> bdbea5c85ecbb7eda0d7c5be7a4f0cfe8a5e516b
