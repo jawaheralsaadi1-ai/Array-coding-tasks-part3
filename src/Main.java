@@ -4,12 +4,15 @@ public class Main {
         //Task 16
         int[] Arraytest16 = {1, 4, 1, 4};
         System.out.println("Task 16 : Result : " + only14(Arraytest16));
+<<<<<<< HEAD
         //Task 17
         int[] Arraytest17 = {1, 2, 1, 4};
         System.out.println("Task 17 : Result : " + isEverywhere(Arraytest17, 4));
         //Task 18
         int[] Arraytest18 = {7, 7,6, 8, 6};
         System.out.println("Task 18 : Result : " + has77(Arraytest18));
+=======
+>>>>>>> bdbea5c85ecbb7eda0d7c5be7a4f0cfe8a5e516b
     }
 
     //Task 16 Method
@@ -20,6 +23,7 @@ public class Main {
         }
         return true;
     }
+<<<<<<< HEAD
 
     //Task 17 method
     public static boolean isEverywhere(int[] nums, int val) {
@@ -39,3 +43,6 @@ public class Main {
     }
 }
 
+=======
+}
+>>>>>>> bdbea5c85ecbb7eda0d7c5be7a4f0cfe8a5e516b
